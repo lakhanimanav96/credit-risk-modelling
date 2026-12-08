@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +222,40 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+=======
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.build/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter and tests
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets/config
+.env
+.env.*
+!.env.example
+
+# Private/local datasets: do not commit data files
+data/*
+!data/.gitkeep
+>>>>>>> 9fffdca (Initial commit: Credit Risk Modelling ML Project)
