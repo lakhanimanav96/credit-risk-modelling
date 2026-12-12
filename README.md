@@ -259,5 +259,4 @@ The automated tests use a small synthetic fixture and do not require you to add 
 - The tuned threshold intentionally prioritizes recall for the bad-risk class, which increases false positives.
 - Subgroup metrics are descriptive and have small sample sizes.
 - Excluding `Sex` does not by itself remove proxy discrimination or establish legal compliance.
-- Do not use this model to approve, reject, price, or otherwise determine real credit applications.
->>>>>>> 9fffdca (Initial commit: Credit Risk Modelling ML Project)
+- Do not use tmodel to approve, reject, price, or otherwise determine real credit applications. 
